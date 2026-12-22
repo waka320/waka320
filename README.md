@@ -6,6 +6,7 @@
 
 - student at **Nagoya University**, **Information** department, majoring **Human and Social Informatics**  
 - X [@waka320port](https://x.com/waka320port)
+- linked in [YukiWakamatsu](https://www.linkedin.com/in/yuki-wakamatsu28/)
 - ✉️ [yuki@wakaport.com](mailto:yuki@wakaport.com)
 
 ## Works
