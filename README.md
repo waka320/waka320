@@ -62,7 +62,7 @@ My research focuses on designing dashboards that help local businesses use pedes
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,python,react,nextjs,tailwind,materialui,fastapi,django,postgres,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,python,react,nextjs,fastapi,django)](https://skillicons.dev)
 
 ## GitHub Stats
 
